@@ -27,7 +27,7 @@
 - **Cơ chế:** Dùng trình biên dịch (**Compiler**) chuyển đổi toàn bộ mã nguồn sang mã máy trước khi chạy, đóng gói thành một tệp thực thi duy nhất (**single executable file**). Ứng dụng chạy trực tiếp khi bấm đúp vào file/icon.
 - **Đặc điểm:** Tốc độ thực thi vượt trội và tối ưu tài nguyên; phù hợp xây dựng các hệ thống lớn, phức tạp như hệ điều hành (OS), trình biên dịch, ứng dụng desktop.
 - **Ví dụ tiêu biểu:** 
-  - **C / C++ / C#:** Dùng trong lõi các hệ điều hành lớn (Windows, macOS, Linux).
+  - **C / C++:** Dùng trong lõi các hệ điều hành lớn (Windows, macOS, Linux).
   - **Java:** Đa nền tảng, nền tảng của Android OS (không nhầm lẫn với JavaScript).
 
 ---

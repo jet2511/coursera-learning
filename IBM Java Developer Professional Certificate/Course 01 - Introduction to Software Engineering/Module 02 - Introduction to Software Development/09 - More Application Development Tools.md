@@ -27,7 +27,7 @@
   4. Chạy bộ kiểm thử tự động (running tests).
   5. Triển khai (deployment) lên hệ thống đích.
 - **Hai phân loại Build Tools:**
-  - **Build-automation utilities:** Tiện ích trực tiếp biên dịch và liên kết mã nguồn (ví dụ: `Webpack` - module bundler cho JS, `Babel` - JS compiler, `WebAssembly`).
+  - **Build-automation utilities:** Tiện ích trực tiếp biên dịch và liên kết mã nguồn (ví dụ: `Webpack` - module bundler cho JS, `Babel` - JS compiler).
   - **Build-automation servers:** Máy chủ kích hoạt các tiện ích build tự động theo lịch (scheduled) hoặc theo sự kiện trigger (như commit mã nguồn).
 
 ---

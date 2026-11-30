@@ -27,14 +27,15 @@
 - **Ví dụ điển hình:** Ubuntu Linux `18.04.2` $\rightarrow$ Phát hành vào tháng 04 năm 2018; cụm `.2` biểu thị bản cập nhật/thay đổi phụ thứ hai.
 
 ### 2.3. Hệ thống đánh số ngữ nghĩa (Semantic Versioning)
-Quy chuẩn thường thấy với 4 thành phần (`MAJOR.MINOR.PATCH.BUILD`):
+SemVer 2.0.0 gồm 3 thành phần bắt buộc (`MAJOR.MINOR.PATCH` hay `X.Y.Z`); build metadata là hậu tố tùy chọn `+BUILD` (ví dụ `1.0.0+20130313144700`), không tính vào số phiên bản.
 
 | Thành phần | Tên gọi | Ý nghĩa kỹ thuật |
 | :--- | :--- | :--- |
 | **1st** | **Major** | Thay đổi lớn, phá vỡ tính tương thích cũ (Breaking changes/New major release). |
 | **2nd** | **Minor** | Bổ sung tính năng mới nhưng vẫn tương thích ngược (New features/Backwards-compatible). |
 | **3rd** | **Patch** | Vá các lỗi nhỏ (Bug fixes/patches). |
-| **4th** | **Build** | Mã số bản build hoặc ngày build (Build number/Build date) với những thay đổi rất nhỏ. |
+
+> Quy ước 4 nhóm số (ví dụ `1.2.3.4`, nhóm cuối là build number/ngày build) thường gặp trong .NET/Windows — đây **không phải** SemVer.
 
 ---
 

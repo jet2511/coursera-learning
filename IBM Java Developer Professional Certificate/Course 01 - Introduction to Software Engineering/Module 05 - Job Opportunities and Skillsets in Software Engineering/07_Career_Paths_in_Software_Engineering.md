@@ -38,7 +38,7 @@
 - Thích làm việc với số liệu → **data engineer / data scientist** → nếu đam mê mảng dữ liệu → **database administrator / developer**.
 - Thích tìm & sửa bug → **software tester**.
 
-> IT là lĩnh vực rộng với nhiều cơ hội; bắt đầu作为 software engineer là lựa chọn tốt, kể cả làm bàn đạp sang vai trò kỹ thuật/lãnh đạo khác sau này.
+> IT là lĩnh vực rộng với nhiều cơ hội; bắt đầu làm software engineer là lựa chọn tốt, kể cả làm bàn đạp sang vai trò kỹ thuật/lãnh đạo khác sau này.
 
 ---
 

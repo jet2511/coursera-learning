@@ -22,7 +22,7 @@
 | 3 | **Product** (Sản phẩm) | Hướng tới **chất lượng**, đồng thời cân nhắc chi phí và thời gian. |
 | 4 | **Judgement** (Phán đoán) | Giữ **chính trực & độc lập**, khách quan, trung thực với software và tài liệu; tránh hối lộ, tính khống, và các nhiệm vụ gây **xung đột lợi ích**. |
 | 5 | **Management** (Quản lý) | Người quản lý phải tuân nguyên tắc, **giảm thiểu rủi ro**, áp dụng quy trình bảo mật, đặt kỳ vọng thực tế, trả công công bằng, thu xếp quyền IP phù hợp. |
-| 6 | **Profession** (Nghề nghiệp) | Bảo vệ danh tiếng nghề bằng chính trực, **không đề cao mình bằng cách hạ người khác**; báo cho sếp/khách biết sẽ tuân thủ code và ** lên tiếng khi có vi phạm**. |
+| 6 | **Profession** (Nghề nghiệp) | Bảo vệ danh tiếng nghề bằng chính trực, **không đề cao mình bằng cách hạ người khác**; báo cho sếp/khách biết sẽ tuân thủ code và **lên tiếng khi có vi phạm**. |
 | 7 | **Colleagues** (Đồng nghiệp) | Đối xử **tôn trọng, công bằng**; khuyến khích đồng nghiệp tuân code; **không chiếm công lao của người khác**. |
 | 8 | **Self** (Bản thân) | **Học suốt đời** và phát triển chuyên môn; nỗ lực tạo phần mềm chất lượng và cư xử chuyên nghiệp. |
 
